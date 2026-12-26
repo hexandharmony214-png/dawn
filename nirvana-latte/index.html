@@ -41,9 +41,6 @@ section{padding-block:clamp(48px,7vw,88px)}
 .cols li{padding:8px 0;border-bottom:1px solid #cfe6f0}.cols li b{font-weight:700}
 .cols li span{display:block;color:#3f5f6d;font-size:16px}.cols p{margin-bottom:6px}
 .cols ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}.cols li.wide{grid-column:1/-1}
-.sig{background:var(--deep);color:#fff}
-.sig ul{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(20px,4vw,50px);margin-top:30px}
-.sig b{display:block;font:400 27px/1.15 Federo,sans-serif;color:var(--sky)}
 .visit{background:var(--sky)}
 .visit .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
 .visit address{font-style:normal;font-size:20px;margin:18px 0 24px}
@@ -54,10 +51,10 @@ footer{background:var(--deep);color:#fff;padding-block:30px}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}footer a{padding-block:8px}
 @media(max-width:760px){
  .hero .in,.visit .in{grid-template-columns:1fr}.hero img{grid-row:1;width:210px;justify-self:start}
- .cols{columns:1}.sig ul{grid-template-columns:1fr 1fr}
+ .cols{columns:1}
  header .btn{display:none}
  .hero>svg{top:auto;height:250px}.hero .in{padding-bottom:225px}}
-@media(max-width:400px){.sig ul{grid-template-columns:1fr}header strong{font-size:21px}}
+@media(max-width:400px){header strong{font-size:21px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -91,14 +88,6 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}footer a{
 
 <section class="menu" id="menu"><div class="in"><h2>Menu</h2><div class="cols" id="cols"></div></div></section>
 
-<section class="sig"><div class="in"><h2>Signature lattes</h2><ul>
-<li><b>Blondie</b>Vanilla and caramel</li>
-<li><b>Bronze</b>Butterscotch and caramel breve</li>
-<li><b>Hazeluxe</b>Hazelnut and caramel mocha</li>
-<li><b>Buckeye</b>Peanut butter and caramel mocha</li>
-<li><b>Sweet + Salty</b>Caramel and white chocolate</li>
-<li><b>Cinnamon Roll</b>White chocolate and brown sugar cinnamon</li></ul></div></section>
-
 <section class="visit" id="visit"><div class="in">
 <div><h2>Find us</h2><address>5054 Highway 49 S<br>Dadeville, AL 36853<br><a href="tel:+12563071253">(256) 307-1253</a></address>
 <div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nirvana+Latte%2C+5054+Highway+49+S%2C+Dadeville%2C+AL+36853">Get directions</a><a class="btn alt" href="https://www.facebook.com/NirvanaLatteLakeMartin">Facebook</a></div></div>
@@ -111,7 +100,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}footer a{
 <tr data-day="4" data-open="6" data-close="14"><th scope="row">Thursday</th><td>6 am to 2 pm</td></tr>
 <tr data-day="5" data-open="6" data-close="14"><th scope="row">Friday</th><td>6 am to 2 pm</td></tr>
 <tr data-day="6" data-open="6" data-close="11"><th scope="row">Saturday</th><td>6 am to 11 am</td></tr>
-<tr data-day="0" data-open="7" data-close="11"><th scope="row">Sunday</th><td>7 am to 11 am</td></tr>
+<tr data-day="0" data-open="6" data-close="11"><th scope="row">Sunday</th><td>6 am to 11 am</td></tr>
 </table></div></div></section>
 </main>
 <footer><div class="in"><span>Nirvana Latte, Lake Martin, Alabama</span><a href="tel:+12563071253">(256) 307-1253</a></div></footer>
