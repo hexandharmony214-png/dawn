@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nirvana Latte</title>
+<meta name="claude:search" content="Website for Nirvana Latte, a coffee shop on Lake Martin in Dadeville, Alabama. Shows opening hours with a live open or closed status, the drink, breakfast and lunch menu, and how to order and find the shop. Sky blue and rust with an illustrated lake at the top. Also a cafe, restaurant or coffee shop website.">
+<meta name="description" content="Coffee, breakfast and lunch on Lake Martin. 5054 Highway 49 S, Dadeville, Alabama. Call (256) 307-1253.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Federo&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--sky:#8ed6f5;--deep:#0f4a66;--rust:#a8431d;--ink:#10313f;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Federo,"Trebuchet MS",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:25px}
+p{margin:0}a{color:inherit}ul{list-style:none;margin:0;padding:0}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+header{position:sticky;top:0;z-index:5;background:#fff}
+header .in{display:flex;align-items:center;gap:clamp(12px,3vw,30px);min-height:64px}
+header strong{font:400 25px/1 Federo,sans-serif;margin-right:auto;white-space:nowrap}
+header a{text-decoration:none;font-weight:600;padding-block:10px}header nav{display:flex;gap:clamp(14px,3vw,30px)}
+header nav a:hover,footer a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:30px;background:var(--rust);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#8b3414}.btn.alt{background:#fff;color:var(--deep)}.btn.alt:hover{background:#e4f5fd}
+.hero{position:relative;background:var(--sky);overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding-block:clamp(36px,5vw,64px) clamp(150px,17vw,220px)}
+.hero p{font-size:19px;max-width:34ch;margin:16px 0 24px}
+.hero img{width:min(100%,360px);height:auto;justify-self:center;border-radius:50%;box-shadow:0 14px 0 -4px #0f4a6630}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.status{display:inline-block;background:#fff;border-radius:20px;padding:5px 15px;font-weight:700;margin-bottom:18px}
+section{padding-block:clamp(48px,7vw,88px)}
+.menu h2{margin-bottom:30px}
+.cols{columns:2;column-gap:clamp(30px,6vw,80px)}
+.cols>div{break-inside:avoid;margin-bottom:38px}
+.cols h3{color:var(--rust);margin-bottom:8px}
+.cols li{padding:8px 0;border-bottom:1px solid #cfe6f0}.cols li b{font-weight:700}
+.cols li span{display:block;color:#3f5f6d;font-size:16px}.cols p{margin-bottom:6px}
+.cols ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}.cols li.wide{grid-column:1/-1}
+.sig{background:var(--deep);color:#fff}
+.sig ul{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(20px,4vw,50px);margin-top:30px}
+.sig b{display:block;font:400 27px/1.15 Federo,sans-serif;color:var(--sky)}
+.visit{background:var(--sky)}
+.visit .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit address{font-style:normal;font-size:20px;margin:18px 0 24px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:18px}
+th,td{text-align:left;padding:10px 0;border-bottom:1px solid #0f4a6640;font-weight:400}td{text-align:right}
+tr.now>*{font-weight:700}
+footer{background:var(--deep);color:#fff;padding-block:30px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}footer a{padding-block:8px}
+@media(max-width:760px){
+ .hero .in,.visit .in{grid-template-columns:1fr}.hero img{grid-row:1;width:210px;justify-self:start}
+ .cols{columns:1}.sig ul{grid-template-columns:1fr 1fr}
+ header .btn{display:none}
+ .hero>svg{top:auto;height:250px}.hero .in{padding-bottom:225px}}
+@media(max-width:400px){.sig ul{grid-template-columns:1fr}header strong{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><strong>Nirvana Latte</strong><nav><a href="#menu">Menu</a><a href="#visit">Visit</a></nav><a class="btn order" href="tel:+12563071253">Call to order</a></div></header>
+<main>
+<div class="hero">
+<svg viewBox="0 0 1200 600" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ed6f5"/><stop offset="1" stop-color="#d9f3fd"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cb9de"/><stop offset="1" stop-color="#1d7198"/></linearGradient>
+<g id="t"><path d="M0-62 16-28H9L22 0H-22L-9-28H-16Z"/><path d="M-3 0H3V10H-3Z"/></g></defs>
+<path fill="url(#s)" d="M0 0H1200V460H0Z"/>
+<path fill="#b5dfea" d="M0 425Q170 365 350 410T720 392T1200 402V470H0Z"/>
+<path fill="#6fa9a4" d="M0 440Q130 398 300 436T640 446T950 428T1200 420V476H0Z"/>
+<g id="trees" fill="#2f6b62"></g>
+<path fill="#2f6b62" d="M0 446Q150 432 330 462L420 474H0ZM1200 440Q1040 430 890 462L820 474H1200Z"/>
+<path fill="url(#w)" d="M0 470H1200V600H0Z"/>
+<g fill="none" stroke="#d9f3fd" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M90 500h120M260 520h60M480 494h150M690 512h70M430 548h110M90 560h80M620 570h130"/></g>
+<path fill="#8b3414" d="M905 548h14v52h-14zM1105 548h14v52h-14z"/>
+<path fill="#c98a5c" d="M850 528H1200V548H836Z"/><path fill="#8f5732" d="M836 548H1200V560H836Z"/>
+<path stroke="#8f5732" stroke-width="2" d="M900 528l-8 20M960 528l-6 20M1020 528l-4 20M1080 528l-2 20M1140 528v20"/>
+<path fill="#fff" d="M970 478h50l-6 54h-38z"/><path fill="#d6e8ef" d="M1002 478h18l-6 54h-14z"/>
+<path fill="#a8431d" d="M965 470h60v10h-60zM973 494h44l-2 20h-40z"/>
+<path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" d="M984 460q-9-12 0-22t0-22M1004 460q-9-12 0-22t0-22"/>
+</svg>
+<div class="in"><div><span class="status" id="status" hidden></span>
+<h1>Coffee, breakfast and lunch on Lake Martin</h1>
+<p>Lattes, biscuits and paninis on Highway 49 in Dadeville. Call ahead and we'll get it started.</p>
+<div class="acts"><a class="btn order" href="tel:+12563071253">Call to order</a><a class="btn alt" href="#menu">See the menu</a></div></div>
+<img src="logo.png" width="720" height="720" alt="Nirvana Latte logo: a smiling coffee cup holding an ice cream cone. Lake Martin, Alabama. Established 2020."></div></div>
+
+<section class="menu" id="menu"><div class="in"><h2>Menu</h2><div class="cols" id="cols"></div></div></section>
+
+<section class="sig"><div class="in"><h2>Signature lattes</h2><ul>
+<li><b>Blondie</b>Vanilla and caramel</li>
+<li><b>Bronze</b>Butterscotch and caramel breve</li>
+<li><b>Hazeluxe</b>Hazelnut and caramel mocha</li>
+<li><b>Buckeye</b>Peanut butter and caramel mocha</li>
+<li><b>Sweet + Salty</b>Caramel and white chocolate</li>
+<li><b>Cinnamon Roll</b>White chocolate and brown sugar cinnamon</li></ul></div></section>
+
+<section class="visit" id="visit"><div class="in">
+<div><h2>Find us</h2><address>5054 Highway 49 S<br>Dadeville, AL 36853<br><a href="tel:+12563071253">(256) 307-1253</a></address>
+<div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nirvana+Latte%2C+5054+Highway+49+S%2C+Dadeville%2C+AL+36853">Get directions</a><a class="btn alt" href="https://www.facebook.com/NirvanaLatteLakeMartin">Facebook</a></div></div>
+<div><h2>Hours</h2>
+<!-- HOURS: change the words AND data-open / data-close (24-hour clock, 14 = 2 pm). Leave both off for a closed day. -->
+<table id="hours">
+<tr data-day="1" data-open="6" data-close="14"><th scope="row">Monday</th><td>6 am to 2 pm</td></tr>
+<tr data-day="2" data-open="6" data-close="14"><th scope="row">Tuesday</th><td>6 am to 2 pm</td></tr>
+<tr data-day="3"><th scope="row">Wednesday</th><td>Closed</td></tr>
+<tr data-day="4" data-open="6" data-close="14"><th scope="row">Thursday</th><td>6 am to 2 pm</td></tr>
+<tr data-day="5" data-open="6" data-close="14"><th scope="row">Friday</th><td>6 am to 2 pm</td></tr>
+<tr data-day="6" data-open="6" data-close="11"><th scope="row">Saturday</th><td>6 am to 11 am</td></tr>
+<tr data-day="0" data-open="7" data-close="11"><th scope="row">Sunday</th><td>7 am to 11 am</td></tr>
+</table></div></div></section>
+</main>
+<footer><div class="in"><span>Nirvana Latte, Lake Martin, Alabama</span><a href="tel:+12563071253">(256) 307-1253</a></div></footer>
+<script>
+{
+/* ---------- EDIT THESE ---------- */
+// Paste the Dripos order link between the quotes. Every "Call to order" button becomes "Order online".
+const ORDER_URL = "";
+// Holidays, as "YYYY-MM-DD".
+const CLOSED_DATES = ["2026-12-25", "2027-01-01"];
+// Menu: [heading, note, items]. An item is "Name" or ["Name", "description"].
+const MENU = [
+ ["Coffee and espresso", "Hot or iced. Oat and almond milk available.", ["Latte","Mocha","Macchiato","Breve","Cappuccino","Americano","Flat white","Cold brew","Drip coffee","Frappe"]],
+ ["House favorites", "", ["Bee Sweet","Bea Arthur","Hedy","Monroe","Cavell","Curie"]],
+ ["Tea, smoothies and energy", "", ["Chai latte or dirty chai","Matcha latte","London fog",["Smoothies","Mango, peach, strawberry, blueberry pomegranate, piña colada"],["Energy drinks","Red Bull, Alani or lemonade with your choice of flavor"]]],
+ ["Breakfast sandwiches", "", [["Bacon, sausage, link, ham or chicken","On a biscuit, croissant, bagel, wrap or toast. Add egg and cheese."]]],
+ ["Breakfast plates", "", ["Breakfast plate","Big breakfast plate","Pancake breakfast","French toast","Avocado toast","Way's grits and eggs","Biscuits and gravy"]],
+ ["Breakfast paninis", "", ["Ham and Swiss","BLT","Caprese croissant","Carder's croissant","Monte Cristo","Fiesta"]],
+ ["Lunch", "", [["Rachel","Turkey, bacon, avocado"],["Ross","Classic club"],["Chandler","BLT"],["Monica","The Italian"],["Phoebe","Vegetarian"],"Bacon and cheese sliders","Three-cheese grilled cheese"]],
+ ["Pastries", "", ["Cinnamon rolls","Muffins","Danishes","Scones"]],
+ ["Take home", "", ["8 oz bags of coffee","Honey","Gift certificates"]]
+];
+/* -------------------------------- */
+const $ = s => document.querySelector(s);
+$("#cols").innerHTML = MENU.map(([h,n,items]) => `<div><h3>${h}</h3>${n?`<p>${n}</p>`:""}<ul>${items.map(i => Array.isArray(i)?`<li class="wide"><b>${i[0]}</b><span>${i[1]}</span></li>`:`<li><b>${i}</b></li>`).join("")}</ul></div>`).join("");
+$("#trees").innerHTML = [[12,1.3],[52,1],[88,1.45],[130,1.1],[168,.9],[205,1.2],[248,.8],[285,.95],[325,.65],[880,.6],[915,.85],[950,.7],[990,1.05],[1030,.85],[1068,1.25],[1105,1],[1146,1.4],[1185,1.1]].map(([x,s]) => `<use href="#t" transform="translate(${x} ${x<600?442+x*.05:446-(x-880)*.02}) scale(${s})"/>`).join("");
+if (ORDER_URL) document.querySelectorAll(".order").forEach(a => { a.href = ORDER_URL; a.textContent = "Order online"; });
+if (ORDER_URL) $(".hero p").textContent = "Lattes, biscuits and paninis on Highway 49 in Dadeville. Order ahead and pick it up.";
+
+const rows = [...document.querySelectorAll("#hours tr")];
+const row = d => rows.find(r => +r.dataset.day === d);
+const say = h => `${h%12||12} ${h<12?"am":"pm"}`;
+const names = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function status(at = new Date()) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(at).map(x=>[x.type,x.value]));
+  const today = Date.UTC(p.year, p.month-1, p.day), now = +p.hour + p.minute/60;
+  rows.forEach(r => r.classList.toggle("now", +r.dataset.day === new Date(today).getUTCDay()));
+  for (let i=0;i<14;i++) {
+    const d = new Date(today + i*864e5), r = row(d.getUTCDay());
+    if (!r.dataset.open || CLOSED_DATES.includes(d.toISOString().slice(0,10))) continue;
+    const o = +r.dataset.open, c = +r.dataset.close;
+    if (i===0 && now>=c) continue;
+    if (i===0 && now>=o) return `Open now until ${say(c)}`;
+    return `Closed. Opens ${i===0?"today":i===1?"tomorrow":names[d.getUTCDay()]} at ${say(o)}`;
+  }
+  return "";
+}
+const show = () => { const t = status(); $("#status").textContent = t; $("#status").hidden = !t; };
+show(); setInterval(show, 60000); window.shopStatus = status;
+
+const ld = document.createElement("script"); ld.type = "application/ld+json";
+ld.textContent = JSON.stringify({"@context":"https://schema.org","@type":"CafeOrCoffeeShop",name:"Nirvana Latte",telephone:"+1-256-307-1253",address:{"@type":"PostalAddress",streetAddress:"5054 Highway 49 S",addressLocality:"Dadeville",addressRegion:"AL",postalCode:"36853",addressCountry:"US"},openingHoursSpecification:rows.filter(r=>r.dataset.open).map(r=>({"@type":"OpeningHoursSpecification",dayOfWeek:names[r.dataset.day],opens:r.dataset.open.padStart(2,0)+":00",closes:r.dataset.close.padStart(2,0)+":00"}))});
+document.head.append(ld);
+}
+</script>
+</body>
+</html>
